@@ -1,0 +1,24 @@
+# Do not commit ROMs, disc images, emulator saves, or generated patched builds.
+*.z64
+*.n64
+*.v64
+*.rom
+*.bin
+*.cue
+*.iso
+*.chd
+*.sav
+*.srm
+*.eep
+*.fla
+*.mpk
+*.st*
+
+# Keep patch files.
+!*.ips
+!*.bps
+!*.xdelta
+
+# Local clutter.
+.DS_Store
+Thumbs.db
