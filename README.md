@@ -1,3 +1,8 @@
+<img width="1272" height="1197" alt="40 winks split screen" src="https://github.com/user-attachments/assets/3232c0f7-2af6-4dd5-a45a-7f0a3b4a9a7b" />
+
+
+
+
 # 40 Winks N64 Top/Bottom Split-Screen Patch
 
 This is an IPS patch for the Nintendo 64 prototype/homebrew release of
